@@ -3961,6 +3961,28 @@ files = [
 ]
 
 [[package]]
+name = "summarytools"
+version = "0.3.0"
+description = "summarytools in jupyter notebook"
+optional = false
+python-versions = ">=3.6"
+groups = ["main"]
+files = [
+    {file = "summarytools-0.3.0-py3-none-any.whl", hash = "sha256:c05e9f143f8ec7fdba1fa03a20fee807543b846ae715a13f5d63a5e957349516"},
+    {file = "summarytools-0.3.0.tar.gz", hash = "sha256:9b6f6e83e2590b81e0308568a68bc0fddc91e3467521c0033a20d62a0f66cdd7"},
+]
+
+[package.dependencies]
+ipython = ">=7.20.0"
+matplotlib = ">=3.3.0"
+numpy = ">=1.18.5"
+pandas = ">=1.4.0"
+
+[package.extras]
+dev = ["check-manifest"]
+test = ["coverage"]
+
+[[package]]
 name = "threadpoolctl"
 version = "3.6.0"
 description = "threadpoolctl"
@@ -4372,4 +4394,4 @@ type = ["pytest-mypy"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.14"
-content-hash = "6ef3f338729d58a8b656794a9d31215f9b8afd490489487e34621e261ff44b98"
+content-hash = "18cd5906d384c5be718f731a80b03775abf808bd4124dd128aa9e38b23cc3214"
